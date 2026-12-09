@@ -1,0 +1,82 @@
+:root {
+  --wine: #802634;
+  --ink: #382225;
+  --rule: #e7dcdc;
+  --paper: #fcf4f2;
+  --gutter: clamp(24px, 6vw, 96px);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: white;
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+}
+.masthead, .hero {
+  width: min(calc(100% - 2 * var(--gutter)), 1280px);
+  margin-inline: auto;
+}
+.masthead {
+  min-height: 100px;
+  padding-block: 24px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand { width: clamp(160px, 24vw, 296px); height: auto; }
+.city { font-size: 15px; line-height: 1.5; }
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+  padding-block: clamp(48px, 6vw, 96px);
+}
+h1 {
+  margin: 0;
+  font: normal clamp(64px, 7.6vw, 114px)/1 Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.035em;
+  color: var(--wine);
+}
+.call {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 16px 24px;
+  margin-top: 40px;
+  border-radius: 32px;
+  background: var(--wine);
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 24px;
+}
+.number { border-left: 1px solid #c48890; padding-left: 16px; }
+.call:hover { background: #651d29; }
+.call:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.print {
+  background: var(--paper);
+  padding: clamp(24px, 3vw, 48px);
+  transform: rotate(2deg);
+  position: relative;
+}
+.print::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #dfc7c7;
+  pointer-events: none;
+}
+.bouquet { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+@media (max-width: 720px) {
+  .masthead { min-height: 72px; padding-block: 20px; }
+  .brand { width: min(46%, 200px); }
+  .city { font-size: 13px; }
+  .hero { grid-template-columns: 1fr; gap: 40px; padding-block: 40px; }
+  h1 { font-size: clamp(60px, 13vw, 84px); }
+  .call { margin-top: 24px; padding: 12px 20px; }
+  .print { width: min(96%, 440px); justify-self: center; }
+}
