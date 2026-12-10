@@ -4,24 +4,56 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff">
+  <meta name="description" content="Цветочный магазин «Праздничный город» в Санкт-Петербурге. Букеты, воздушные шары и упаковка подарков на Кронверкском проспекте, 45.">
   <title>Праздничный город — цветы, шары и упаковка в Санкт-Петербурге</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="masthead">
     <img class="brand" src="media/wordmark.png" alt="Праздничный город">
-    <span class="city">Санкт-Петербург</span>
+    <nav aria-label="Разделы страницы"><a href="#about">О магазине</a><a href="#contacts">Контакты</a></nav>
   </header>
   <main>
     <section class="hero" aria-labelledby="title">
       <div class="intro">
         <h1 id="title">Цветы,<br>шары<br>и упаковка</h1>
+        <p class="lead">Цветочный магазин на Кронверкском проспекте в Санкт-Петербурге.</p>
         <a class="call" href="tel:+79217828292">
           <span>Позвонить</span><span class="number">+7 921 782-82-92</span>
         </a>
       </div>
       <div class="print">
         <img class="bouquet" src="media/bouquet.webp" width="1106" height="1238" alt="Заяц с охапкой красных роз и воздушными шарами">
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="section-inner">
+        <h2 id="about-title">О магазине</h2>
+        <div class="story">
+          <p>В «Праздничном городе» мы собираем букеты и корзины из живых цветов, подбираем воздушные шары и упаковываем подарки.</p>
+          <p>Готовитесь к свадьбе или дню рождения? Позвоните нам, чтобы обсудить цветочную композицию, оформление шарами или доставку по городу.</p>
+        </div>
+      </div>
+    </section>
+    <section class="contacts" id="contacts" aria-labelledby="contact-title">
+      <div class="section-inner">
+        <div>
+          <h2 id="contact-title">Как нас найти</h2>
+          <address>Санкт-Петербург,<br>Кронверкский проспект, 45</address>
+          <a class="map-link" href="https://yandex.ru/maps/2/saint-petersburg/?text=Санкт-Петербург%2C%20Кронверкский%20проспект%2C%2045">Открыть в Яндекс Картах</a>
+        </div>
+        <div class="details">
+          <a class="phone" href="tel:+79217828292">+7 921 782-82-92</a>
+          <a class="save" href="media/holiday-city.vcf" download>Сохранить контакт</a>
+          <div class="socials">
+            <a href="https://vk.com/holidaycity" aria-label="ВКонтакте — holidaycity">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.16 18.5c-7.5 0-11.78-5.14-11.96-13.7h3.76c.12 6.28 2.89 8.94 5.09 9.49V4.8h3.54v5.42c2.17-.23 4.45-2.7 5.22-5.42h3.54a10.58 10.58 0 0 1-4.81 6.82 10.86 10.86 0 0 1 5.63 6.88h-3.9c-.82-2.6-2.84-4.62-5.68-4.89v4.89z"/></svg>ВКонтакте
+            </a>
+            <a href="https://www.instagram.com/holiday_city_spb/" aria-label="Instagram — holiday_city_spb">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
